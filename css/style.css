@@ -1,0 +1,173 @@
+/* General page styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #20232a;
+    color: white;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+/* Main game container */
+.game-container {
+    text-align: center;
+}
+
+h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+    color: #f5b942;
+}
+
+
+canvas {
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    background-color: #87ceeb;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+}
+
+.instructions {
+    margin-top: 20px;
+    font-size: 16px;
+    color: #cccccc;
+}
+
+.restartButton{
+    margin-top: 15px;
+    padding: 12px 25px;
+
+    background-color: #f5b942;
+    color: #20232a;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.restartButton:hover{
+    background-color: #e6a92f;
+}
+
+/*Game Wrapper*/
+.game-wrapper{
+    position: relative;
+    border: 5px solid #f5b942;
+    border-radius: 10px;
+    overflow: hidden;
+
+    width: min(480px, 95vw, 65vh);
+    aspect-ratio: 3/4;
+}
+
+/*Game Screens*/
+.game-screen{
+    position:absolute;
+    top: 0;
+    left: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background: rgba(32,35,42,0.88);
+
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    color:white;
+    text-align: center;
+
+    padding: 20px;
+}
+
+.game-screen h2{
+    font-size: 38px;
+    color: #f5b942;
+    margin-bottom: 15px;
+}
+
+.game-screen p{
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.menu-chicken{
+    font-size: 75px;
+    margin: 20px 0;
+}
+
+/*Menu Buttons*/
+.game-screen button{
+    padding: 14px 35px;
+
+    background: #f5b942;
+    color: #20232a;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    margin-top: 20px;
+}
+
+.game-screen button:hover{
+    background: #e6a92f;
+}
+
+.hidden{
+    display:none;
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+
+body{
+    min-height: 100vh;
+    padding: 10px;
+}
+
+h1{
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.instructions {
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+.game-screen h2 {
+    font-size: 28px;
+}
+
+.game-screen p {
+    font-size: 16px;
+}
+
+.game-screen button {
+    font-size: 18px;
+    min-height: 48px;
+}
+}

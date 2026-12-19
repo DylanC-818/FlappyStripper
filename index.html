@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flappy Stripper</title>
+        <link rel="stylesheet" href="css/style.css">
+    </head>
+
+    <body>
+        <main class="game-container">
+            <h1>Flappy Stripper</h1>
+
+            <div class="game-wrapper">
+                <canvas id="gameCanvas" width="480" height="640">                    
+                </canvas>
+
+                <!-- Main Menu -->
+                 <div id="mainMenu" class="game-screen">
+                    <h2>FLAPY STRIPPER</h2>
+
+                    <p>Help the chicken strip.</p>
+
+                    <div class="menu-chicken"></div>
+
+                    <p id="menuBestScore">Best Score: 0</p>
+
+                    <button id="playButton">PLAY</button>
+                 </div>
+
+                 <!-- Game Over Screen -->
+                  <div id="gameOverScreen" class="game-screen hidden">
+                    <h2>GAME OVER!</h2>
+
+                    <div class="menu-chicken"></div>
+
+                    <p id="finalScore">Score: 0</p>
+
+                    <p id="gameOverBestScore">Best Score: 0</p>
+                    
+                    <button id="playAgainButton">PLAY AGAIN</button>
+                  </div>
+            </div>
+
+            
+
+            <p class="instructions">
+                Press SPACE, CLICK, or TAP to flap!
+            </p>
+        </main>
+        <script src="js/particles.js"></script>
+        <script src="js/player.js"></script>
+        <script src="js/obstacles.js"></script>
+        <script src="js/main.js"></script>
+</body>
+</html>
